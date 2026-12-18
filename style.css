@@ -1,0 +1,25 @@
+body {
+  font-family: "Lexend", Arial, sans-serif;
+  font-weight: 400;
+}
+
+h1, h2, .site-name {
+  font-family: "Literata", Georgia, serif;
+  font-weight: 700;
+}
+
+nav a {
+  font-weight: 500;
+}
+
+.price {
+  font-weight: 500;
+}
+
+th {
+  font-weight: 500;
+}
+
+label {
+  font-weight: 500;
+}
